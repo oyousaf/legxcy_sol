@@ -123,12 +123,6 @@ const projects = [
     "https://astra-ai.legxcysol.dev",
   ],
   [
-    "Ace Motor Sales",
-    "A dealership website with listings and reviews.",
-    "ams",
-    "https://acemotorsales.uk",
-  ],
-  [
     "Unlock Your Potential",
     "A charity championing social mobility through mentorship.",
     "uyp",
