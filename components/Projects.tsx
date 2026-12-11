@@ -101,13 +101,13 @@ const projects = [
   [
     "Beds4U",
     "A fully fledged e-commerce storefront for a British bed manufacturer.",
-    "hxmza",
+    "b4u",
     "https://saeed.hxmza.uk",
   ],
   [
     "Hxmza",
     "A distinctive home for a car rental business.",
-    "hxmza-hub",
+    "hxmza",
     "https://hxmza.uk",
   ],
   [
